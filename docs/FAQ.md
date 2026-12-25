@@ -33,6 +33,21 @@
 不会。只监听 `127.0.0.1`，`Cache-Control: no-store`，无远程接口、无遥测。
 数据全在 `tradedocs.sqlite3`。
 
+### 双击 bat 提示 `No usable Python 3.8+` / `the bundled runtime is missing`？
+
+多半是**下成了源码包**。仓库首页绿色的 `Code → Download ZIP` 里只有源码，
+按设计不含随包 Python 运行时（`runtime/` 被 `.gitignore` 排除），
+没装 Python 的电脑就会报这个错；`No data was changed` 表示数据没有被改动过。
+
+任选一种处理：
+
+1. **推荐**：到 [Releases 页面](https://github.com/DowneyQiu/tradedocs-pro/releases/tag/v1.0.0)
+   最下面的 Assets 区下载 `TradeDocsPro_Share_v1.0_Portable.zip`，**完整解压**
+   （`runtime\python\` 必须和 `启动TradeDocsPro.bat` 在同一层），双击 bat，无需另装 Python。
+   别只挑文件复制，也别放进需要管理员权限的目录；若杀毒软件删了 `python.exe`，恢复后重开。
+2. 坚持用源码：安装 Python 3.8+ 并勾选 `Add Python to PATH`，再双击 bat
+   （或 `python server.py`）。首次运行会自动创建 `tradedocs.sqlite3`。
+
 ### 为什么打印出来配色不对 / 有 about:blank？
 
 「另存为 PDF」时**勾选「背景图形」**。

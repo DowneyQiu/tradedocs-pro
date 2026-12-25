@@ -77,10 +77,15 @@
 
 ### 方式 A：直接能跑（推荐给不写代码的人）
 
-下载 Release 里的 **`TradeDocsPro_开源分享版_v1.0_免安装.zip`**，完整解压到任意文件夹，
+到 [Releases 页面](https://github.com/DowneyQiu/tradedocs-pro/releases/tag/v1.0.0)
+最下面的 **Assets** 区下载 **`TradeDocsPro_Share_v1.0_Portable.zip`**，完整解压到任意文件夹
+（别只挑几个文件复制，`runtime\python\` 要和 bat 在同一层），
 双击 `启动TradeDocsPro.bat`。随包 `runtime/python/` 已带 Python，无需另装。
 浏览器自动打开 `http://127.0.0.1:8965/`（端口占用会在 8965–8995 内顺延，以窗口显示为准）。
 
+> **不要点仓库首页绿色的 `Code → Download ZIP`**：那是源码包，不含随包运行时，
+> 没装 Python 的电脑会报 `No usable Python 3.8+ ... the bundled runtime is missing`。
+> 已经报了这个错怎么办，见 [FAQ](docs/FAQ.md)。
 > 关掉那个黑色命令行窗口就等于关掉服务；换电脑直接复制整个文件夹。
 > 打印／另存 PDF 时记得勾选「背景图形」，否则配色会丢失。
 
